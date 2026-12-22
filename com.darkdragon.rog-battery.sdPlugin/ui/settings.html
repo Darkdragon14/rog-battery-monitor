@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+	<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>
+		ROG Battery Monitor
+	</title>
+	<style>
+		body {
+			font: 13px system-ui;
+			color: #eee;
+			background: #2d2d2d;
+			margin: 16px;
+		}
+		label {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			margin: 12px 0;
+			gap: 12px;
+		}
+		input[type="number"] {
+			width: 64px;
+		}
+		input {
+			background: #444;
+			color: white;
+			border: 1px solid #777;
+			padding: 4px;
+		}
+		button {
+			padding: 7px;
+			color: white;
+			background: #555;
+			border: 0;
+		}
+		small {
+			color: #ccc;
+		}
+		#error {
+			color: #ff7777;
+		}
+	</style>
+	<p>ASUS ROG Spatha X</p>
+	<small
+		>Updates every 30 seconds. Press the key to refresh. A gray "--" means the mouse is absent, asleep, or the reading
+		is unavailable.</small
+	>
+	<form id="form">
+		<label>Red threshold (%) <input id="low" type="number" min="0" max="98" required /></label
+		><label>Orange threshold (%) <input id="medium" type="number" min="1" max="99" required /></label>
+		<label>Green <input id="green" type="color" /></label><label>Orange <input id="orange" type="color" /></label
+		><label>Red <input id="red" type="color" /></label><label>Charging <input id="blue" type="color" /></label
+		><label>Unavailable <input id="gray" type="color" /></label>
+		<p id="error" role="status"></p>
+		<button type="button" id="reset">Reset to defaults</button>
+	</form>
+	<script src="settings.js"></script>
+</html>

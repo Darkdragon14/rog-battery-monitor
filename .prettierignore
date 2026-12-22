@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.sdPlugin/bin/
+*.sdPlugin/node_modules/
+*.sdPlugin/logs/
+*.sdPlugin/licenses/
+pnpm-lock.yaml

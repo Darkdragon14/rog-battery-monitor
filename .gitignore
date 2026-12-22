@@ -1,0 +1,4 @@
+node_modules/
+*.sdPlugin/bin/
+*.sdPlugin/node_modules/
+*.sdPlugin/logs/

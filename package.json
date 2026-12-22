@@ -1,0 +1,32 @@
+{
+    "name": "rog-battery-monitor",
+    "version": "0.1.1",
+    "private": true,
+    "type": "module",
+    "license": "MIT",
+    "scripts": {
+        "build": "tsx scripts/assets.ts && node scripts/build.mjs",
+        "check": "tsc --noEmit",
+        "test": "tsx --test tests/*.test.ts",
+        "test:integration": "node --test tests/integration.test.mjs",
+        "diagnose": "tsx src/diagnose.ts",
+        "validate": "streamdeck validate com.darkdragon.rog-battery.sdPlugin",
+        "pack": "streamdeck pack com.darkdragon.rog-battery.sdPlugin --output dist --force && prettier --write com.darkdragon.rog-battery.sdPlugin/manifest.json",
+        "prettier:check": "prettier --check .",
+        "prettier:write": "prettier --write ."
+    },
+    "dependencies": {
+        "@elgato/streamdeck": "^3.0.6",
+        "node-hid": "^3.2.0"
+    },
+    "devDependencies": {
+        "@elgato/cli": "^1.7.0",
+        "@elgato/prettier-config": "^0.3.3",
+        "@resvg/resvg-js": "^2.6.2",
+        "@types/node": "^24.0.0",
+        "esbuild": "^0.27.0",
+        "prettier": "^3.10.1",
+        "tsx": "^4.20.0",
+        "typescript": "^5.9.0"
+    }
+}
